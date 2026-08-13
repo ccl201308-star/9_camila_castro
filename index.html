@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camila</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="contenedor">
+            <h1 class="titulo">Página web</h1>
+        </div>
+    </header>
+    <br>
+    <div class="conten-principal">
+        <div class="conten-imagen">
+            <img class="boton-imagen" src="foto.1.png" alt="Foto">
+        </div>
+
+        <div class="conten-parrafo">
+            <h1 class="p-nombre">Camila Castro Llanos</h1>
+            <p class="parrafo">Hola, hoy te vengo a presentar mi página web. Tengo 14, me gusta el color rosa y escuchar música. Estudio en el Liceo Santa Bernardita. Esta es mi primera página, espero que la disfrutes como yo.</p>
+
+            <div class="botones_1">
+                <button class="boton_1" id="btn-toggle">Boton 1</button>
+                <button class="boton_1" id="btn-color">Boton 2</button>
+                <a href="Registro.html"><button class="boton_1">Boton 3</button></a>
+            </div>
+            <div class="horario" id="horario">
+                <h1 class="h-titulo">Horario</h1>
+                <table class="tabla" id="tabla-clases">
+                    <tr>
+                        <th>Hora</th>
+                        <th>Dia 1</th>
+                        <th>Dia 2</th>
+                        <th>Dia 3</th>
+                        <th>Dia 4</th>
+                        <th>Dia 5</th>
+                        <th>Dia 6</th>
+                        <th>Dia 7</th>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>SOCIALES</td>
+                        <td>MATEMÁTICAS</td>
+                        <td>FÍSICA</td>
+                        <td>ENGLISH</td>
+                        <td>MATEMÁTICAS</td>
+                        <td>ENGLISH</td>
+                        <td>Edu.Fisica</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>ESPAÑOL</td>
+                        <td>Edu.Fisica</td>
+                        <td>MATEMÁTICAS</td>
+                        <td>SOCIALES</td>
+                        <td>BIOLOGÍA</td>
+                        <td>FRANCES</td>
+                        <td>MATEMÁTICAS</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                        <td>Descanso</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>BIOLOGÍA</td>
+                        <td>INFORMÁTICA</td>
+                        <td>SKILLS</td>
+                        <td>ESPAÑOL</td>
+                        <td>DIBUJO</td>
+                        <td>ENGLISH</td>
+                        <td>BIOLOGÍA</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>CÁTEDRA</td>
+                        <td>SOCIALES</td>
+                        <td>ENGLISH</td>
+                        <td>ÉTICA</td>
+                        <td>DIBUJO</td>
+                        <td>QUÍMICA</td>
+                        <td>SOCIALES</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>GEOMETRÍA</td>
+                        <td>ESPAÑOL</td>
+                        <td>BIOLOGÍA</td>
+                        <td>BIOLOGÍA</td>
+                        <td>SOCIALES</td>
+                        <td>ROBÓTICA</td>
+                        <td>ESPAÑOL</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>ENGLISH</td>
+                        <td>FRANCES</td>
+                        <td>DANZAS</td>
+                        <td>MATEMÁTICAS</td>
+                        <td>DANZAS</td>
+                        <td>MATEMÁTICAS</td>
+                        <td>SOCIALES</td>
+                    </tr>
+                    <tr>
+                        <td>6:50am-7:50</td>
+                        <td>INFORMÁTICA</td>
+                        <td>FILOSOFÍA</td>
+                        <td>PILEO</td>
+                        <td>FRANCES</td>
+                        <td>ESPAÑOL</td>
+                        <td>PILEO</td>
+                        <td>ENGLISH</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const horario = document.getElementById('horario');
+        const btn = document.getElementById('btn-toggle');
+        horario.style.display = 'none';
+
+        btn.addEventListener('click', () => {
+            horario.style.display = horario.style.display === 'none' ? 'block' : 'none';
+        });
+
+        const botonColor = document.getElementById('btn-color');
+        const miTabla = document.getElementById('tabla-clases');
+        const hTitulo = document.querySelector('.h-titulo');
+        let amarillo = false;
+
+        botonColor.addEventListener('click', () => {
+            amarillo = !amarillo;
+            if (amarillo) {
+                miTabla.style.backgroundColor = '#FFD700';
+                miTabla.style.color = '#000';
+                miTabla.style.borderColor = '#000';
+                miTabla.querySelectorAll('td, th').forEach(celda => {
+                    celda.style.borderColor = '#000';
+                });
+                hTitulo.style.color = '#000';
+            } else {
+                miTabla.style.backgroundColor = '';
+                miTabla.style.color = '';
+                miTabla.style.borderColor = '';
+                miTabla.querySelectorAll('td, th').forEach(celda => {
+                    celda.style.borderColor = '';
+                });
+                hTitulo.style.color = '';
+            }
+        });
+    </script>
+</body>
+</html>
